@@ -1,0 +1,31 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    double a, b, c, d, e, f, det, x, y;
+    // ax + by = c
+    // dx + ey = f
+    cout << "Ingrese a, b, c: ";
+    cin >> a >> b >> c;
+    cout << "Ingrese d, e, f (valor independiente de la segunda ecuacion): ";
+    cin >> d >> e >> f;
+
+    det = a * e - b * d;
+
+    if (det != 0) {
+        x = (c * e - b * f) / det;
+        y = (a * f - c * d) / det;
+        cout << "Tipo de solucion: Solucion unica." << endl;
+        cout << "X = " << x << ", Y = " << y << endl;
+    } else {
+        if (a * f - c * d == 0 && c * e - b * f == 0) {
+            cout << "Tipo de solucion: Infinitas soluciones." << endl;
+        } else {
+            cout << "Tipo de solucion: Sin solucion." << endl;
+        }
+    }
+
+    cout << "En general existen 3 tipos de soluciones posibles: unica, infinitas o ninguna." << endl;
+
+    return 0;
+}
