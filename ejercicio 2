@@ -1,0 +1,28 @@
+#include <iostream>
+#include <cmath>
+using namespace std;
+
+int main() {
+    double a, b, c, disc, x1, x2;
+    cout << "Ingrese a, b y c: ";
+    cin >> a >> b >> c;
+
+    if (a == 0) {
+        cout << "No es una ecuacion cuadratica (a debe ser distinto de 0)." << endl;
+    } else {
+        disc = b * b - 4 * a * c;
+        if (disc < 0) {
+            cout << "No tiene soluciones reales." << endl;
+        } else if (disc == 0) {
+            x1 = -b / (2 * a);
+            cout << "Una solucion real: x1 = x2 = " << x1 << endl;
+        } else {
+            x1 = (-b + sqrt(disc)) / (2 * a);
+            x2 = (-b - sqrt(disc)) / (2 * a);
+            cout << "x1 = " << x1 << endl;
+            cout << "x2 = " << x2 << endl;
+        }
+    }
+
+    return 0;
+}
