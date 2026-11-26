@@ -1,0 +1,47 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    char continuar = 's';
+    int totalClases = 48; // 16 * 3
+    float maxFaltas = totalClases * 0.20f; // 9.6 faltas
+
+    while (continuar == 's' || continuar == 'S') {
+        float p1, p2, practico, finalExam, promedio, nf;
+        int faltas;
+
+        cout << "\nIngrese nota Parcial 1 (sobre 100): ";
+        cin >> p1;
+        cout << "Ingrese nota Parcial 2 (sobre 100): ";
+        cin >> p2;
+        cout << "Ingrese nota Examen Practico (sobre 100): ";
+        cin >> practico;
+        cout << "Ingrese nota Examen Final (sobre 100): ";
+        cin >> finalExam;
+        cout << "Ingrese numero de faltas: ";
+        cin >> faltas;
+
+        if (faltas > maxFaltas) {
+            finalExam = 0;
+            cout << "Exceso de faltas (>20%). Examen final anulado (0)." << endl;
+        }
+
+        // Parciales 40% en total (20% cada uno), practico 20%, final 40%
+        nf = p1 * 0.20f + p2 * 0.20f + practico * 0.20f + finalExam * 0.40f;
+        promedio = (p1 + p2 + practico + finalExam) / 4.0f;
+
+        cout << "Promedio de notas: " << promedio << endl;
+        cout << "Nota final (NF): " << nf << endl;
+
+        if (nf >= 51) {
+            cout << "Estado: APROBADO" << endl;
+        } else {
+            cout << "Estado: REPROBADO" << endl;
+        }
+
+        cout << "Desea calcular otra nota final? (s/n): ";
+        cin >> continuar;
+    }
+
+    return 0;
+}
