@@ -1,0 +1,26 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    float P;
+    cout << "Ingrese el peso P en gramos: ";
+    cin >> P;
+
+    if (P <= 0) {
+        cout << "Peso invalido" << endl;
+    } else if (P < 50) {
+        cout << "Costo: Bs. 1.50" << endl;
+    } else if (P <= 100) {
+        cout << "Costo: Bs. 4.00" << endl;
+    } else if (P <= 200) {
+        cout << "Costo: Bs. 6.00" << endl;
+    } else if (P <= 350) {
+        cout << "Costo: Bs. 10.50" << endl;
+    } else if (P <= 500) {
+        cout << "Costo: Bs. 15.00" << endl;
+    } else {
+        cout << "NO PUEDE ENVIAR COMO CARTA" << endl;
+    }
+
+    return 0;
+}
