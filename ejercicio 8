@@ -1,0 +1,33 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int cantHamb, cantQueso, cantPapas, cantSoda, totalCant;
+    float subHamb, subQueso, subPapas, subSoda, totalPagar;
+
+    cout << "Cantidad de Hamburguesas (3Bs): ";
+    cin >> cantHamb;
+    cout << "Cantidad de Hamburguesas con queso (5Bs): ";
+    cin >> cantQueso;
+    cout << "Cantidad de Papas fritas (2Bs): ";
+    cin >> cantPapas;
+    cout << "Cantidad de Soda (2.5Bs): ";
+    cin >> cantSoda;
+
+    subHamb = cantHamb * 3.0f;
+    subQueso = cantQueso * 5.0f;
+    subPapas = cantPapas * 2.0f;
+    subSoda = cantSoda * 2.5f;
+
+    totalCant = cantHamb + cantQueso + cantPapas + cantSoda;
+    totalPagar = subHamb + subQueso + subPapas + subSoda;
+
+    cout << "\nITEM                          CANTIDAD    TOTAL PARCIAL" << endl;
+    cout << "Hamburguesas (3Bs)            " << cantHamb << "           " << subHamb << endl;
+    cout << "Hamburguesas con queso (5Bs)  " << cantQueso << "           " << subQueso << endl;
+    cout << "Papas fritas (2Bs)            " << cantPapas << "           " << subPapas << endl;
+    cout << "Soda (2.5Bs)                  " << cantSoda << "           " << subSoda << endl;
+    cout << "TOTAL                         " << totalCant << "           " << totalPagar << endl;
+
+    return 0;
+}
