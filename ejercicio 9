@@ -1,0 +1,46 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int opcion;
+    float L, R, B, H, area;
+    float pi = 3.14159265f;
+
+    do {
+        cout << "\n--- MENU DE AREAS ---" << endl;
+        cout << "1. Cuadrado" << endl;
+        cout << "2. Circulo" << endl;
+        cout << "3. Triangulo" << endl;
+        cout << "4. Salir" << endl;
+        cout << "Elija una opcion: ";
+        cin >> opcion;
+
+        switch (opcion) {
+            case 1:
+                cout << "Ingrese el lado L: ";
+                cin >> L;
+                area = L * L;
+                cout << "Area del cuadrado: " << area << endl;
+                break;
+            case 2:
+                cout << "Ingrese el radio R: ";
+                cin >> R;
+                area = pi * R * R;
+                cout << "Area del circulo: " << area << endl;
+                break;
+            case 3:
+                cout << "Ingrese la base B y altura H: ";
+                cin >> B >> H;
+                area = (B * H) / 2.0f;
+                cout << "Area del triangulo: " << area << endl;
+                break;
+            case 4:
+                cout << "Saliendo..." << endl;
+                break;
+            default:
+                cout << "Opcion no valida." << endl;
+        }
+    } while (opcion != 4);
+
+    return 0;
+}
